@@ -116,6 +116,12 @@ pip install -r requirements.txt
 
 Dataset is not included in this repo (see Data section for download instructions).
 
+## 📚 References
+ 
+- Original dataset & task: [ML4SCI DeepLense — GSoC 2026](https://ml4sci.org/gsoc/projects/2026/project_DEEPLENSE.html)
+- Foundational paper: *Deep Learning the Morphology of Dark Matter Substructure* — [arXiv:1909.07346](https://arxiv.org/abs/1909.07346)
+---
+
 ## Acknowledgments
 
 Built as independent practice based on the ML4SCI DeepLense GSoC 2026 project description.
