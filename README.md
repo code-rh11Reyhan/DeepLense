@@ -22,8 +22,6 @@ ROC-AUC and per-class recall/precision are used instead throughout.
 
 - Source: HSC-SSP survey cutouts, pre-split into train/test, lens/non-lens folders
   (`.npy` files, shape `(3, 64, 64)`, values normalized to `[0, 1]` per-image)
-- Download: [dataset link] — dataset is large; recommend loading directly into a
-  Colab/Kaggle session rather than local disk (see `notebooks/exploration.ipynb`)
 
 **Measured class balance (not assumed from documentation — verified directly):**
 
